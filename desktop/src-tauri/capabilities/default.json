@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Switchboard window",
+  "windows": ["main"],
+  "permissions": ["core:default", "allow-relay", "dialog:allow-open"]
+}
